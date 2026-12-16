@@ -20,11 +20,9 @@ The workshop involves discussion and talks around the following topics:
  - How can recursive systems remain stable under noisy, sparse, expensive feedback?
  - What lessons transfer between digital discovery (algorithms, models, code) and physical discovery (proteins, materials, robotics)?
 
-## Expression of Interest
+## Registration
 
-Registration for the workshop will open in late 2026.
-
-As the number of spots is limited, we are soliciting an expression of interest. If you are a PhD student, postdoc, research scientist (or similar in industry), or PI/faculty/group leader interested in the topics above, please submit an [expression of interest form](https://docs.google.com/forms/d/e/1FAIpQLSckgm7SV8dZ-9jD8AhIxyGBto6HGj5CoNn8avunF19GWqfVQw/viewform). Based on fit and logistical capacity, the organizers will select from the pool of interested participants. Chosen participants will be contacted by email with further details and the registration process.
+Please register for the workshop using the [registration form](https://docs.google.com/forms/d/e/1FAIpQLSciey_whsDGsFdnd6HlKmke1MsYxUqpJobwxtsPWTFVPnRCRQ/viewform?usp=publish-editor) before 6 January, 2027.
 
 ## Questions
 
